@@ -1,5 +1,4 @@
- <img src="https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/logoMiC.png" width="100" >
-
+<img src="https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/logoMiC.png" width="100" >
 ## About
 
 MiC is an ImageJ plugin to compare segmentation masks. 
