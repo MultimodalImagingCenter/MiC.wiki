@@ -1,4 +1,4 @@
-<img src="https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/logoMiC.png" width="100" >
+<img src="https://github.com/MultimodalImagingCenter/MiC/assets/93767992/c3d815cf-9233-48f9-ae8b-9c49f1b30e6f" width="100" >
 
 ## About
 
@@ -22,7 +22,7 @@ MiC is an ImageJ plugin to compare segmentation masks.
 
 run >Plugin>MiC>Mask instant Comparator
 
-![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/MiC_Dialog.png)
+![MiC_Dialog](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/471b2b6a-6b85-4988-a2bc-813dfbba63ec)
 
 ### Parameters
 
@@ -59,7 +59,7 @@ Selection of filters on objects to remove objects touching border of image or sm
 
 Once the program ends the computation, several ouputs are displayed.
 
-![MiC, outputs](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/MiC_results_screenshot.png)
+![MiC_results_screenshot](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/43f7f581-01fe-4018-a2cb-3b3b155a7731)
 
 Depending on the choice of parameters, the outputs consist of 
 + one stack of superimposed masks (if "show composite images" is checked)
@@ -74,30 +74,31 @@ Depending on the choice of parameters, the outputs consist of
 
 #### image: display of masks GT_VS_mask
 
-![MiC, output image](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/MiC_output_image.png)
+![MiC_output_image](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/c2bc3c85-bf27-44f9-a433-7996f0f78033)
+
 This stack of images is displayed when the option "Show composite images" is selected. The first slice is the pixel level superposition if the option "Pixel" is selected. The second is the Object level (IoU = 0.5) superposition if the option "Object (IoU=0.5)" is selected. The next slices correspond to object level  with varying IoU thresholds, when the corresponding option is selected. The IoU thresholds used are displayed in the slice label.
 
 The mask to test is superimposed to the ground truth with a color code
 + for pixel level
-	*  ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/green.png) **green** for GT (FN)
-	* ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/red.png) **red** for mask (FP)
-	* ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/yellow.png) **yellow** where the two masks overlaps (TP)
+	*  ![green](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/1a31a6c3-b4e9-4e1f-a575-19c77c282fa1) **green** for GT (FN)
+	* ![red](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/e64296ce-dc93-4e90-8cb8-24a005b8f8ab) **red** for mask (FP)
+	* ![yellow](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/f270c1f0-dc24-407a-b68b-981c7d95ad09) **yellow** where the two masks overlaps (TP)
 
 <BR>
 
 + for object level (the IoU threshold is displayed in the slice label)	
-	-  ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/yellow.png) **yellow** (TP): these are objects common to both masks (GT, test) and validated by the given IoU threshold. 
-	-  ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/green.png) **green** (TP): these are true positives with objects that are underestimated (smaller in the test mask).
-	- ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/red.png) **red** (TP): these are true positives with objects that are overestimated (larger in the test mask). 
-	- ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/darkgreen.png) **dark green** (FN): these are false negatives, objects in the GT mask that don't match any object in test mask.
-	- ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/blue.png) **blue** (FP): These are false positives, test mask objects that do not match any object in GT mask.
-	- ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/cyan.png) **cyan** (FP and FN or FP): two possibilities:
+	-  ![yellow](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/f270c1f0-dc24-407a-b68b-981c7d95ad09) **yellow** (TP): these are objects common to both masks (GT, test) and validated by the given IoU threshold. 
+	-  ![green](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/1a31a6c3-b4e9-4e1f-a575-19c77c282fa1) **green** (TP): these are true positives with objects that are underestimated (smaller in the test mask).
+	- ![red](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/e64296ce-dc93-4e90-8cb8-24a005b8f8ab) **red** (TP): these are true positives with objects that are overestimated (larger in the test mask). 
+	- ![darkgreen](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/a81f23bf-6517-4834-907a-ee6dc2aa25de) **dark green** (FN): these are false negatives, objects in the GT mask that don't match any object in test mask.
+	- ![blue](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/0598441d-b150-4927-ab1b-70dd5ff799be) **blue** (FP): These are false positives, test mask objects that do not match any object in GT mask.
+	- ![cyan](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/85686a9e-6039-4188-bbb6-a3f55f6b6513) **cyan** (FP and FN or FP): two possibilities:
 		- these are objects common to both masks (GT, test ) but not validated by the given IoU threshold. 
 		- These are false positives corresponding to the division of an object in the GT mask into several objects in the test mask. One of the objects in the test mask will be yellow or cyan (depending on validation by the given IoU threshold), the others will necessarily be cyan.
-	- ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/orange.png) **orange** (FN): These are false negatives corresponding to the merging of objects in the GT mask into a single object in the test mask, one of whose objects is validated by the given IoU threshold. One of the objects in the GT mask will be yellow, while the others will be orange.
-	- ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/royalblue.png) **royal blue** (FP): These are false positives that correspond to the merging of objects in the GT mask into a single object in the test mask, one of whose objects has a match but is not validated by the given IoU threshold. One of the objects in the GT mask will be cyan, the others will be royal blue (often also associated with dark green).
-	-   ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/grey.png) **grey**: these are objects eliminated with respect of distance to border parameter. 
-	-  ![MiC, dialog window](https://github.com/MultimodalImagingCenter/MiC/tree/main/ressources/black.png) **black**: pixels belonging to no object.
+	- ![orange](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/6cab2dc6-1f00-4473-a0f1-a41976d4c17e) **orange** (FN): These are false negatives corresponding to the merging of objects in the GT mask into a single object in the test mask, one of whose objects is validated by the given IoU threshold. One of the objects in the GT mask will be yellow, while the others will be orange.
+	- ![royalblue](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/4023e6c7-7bc8-4f42-aac9-233b245ce835) **royal blue** (FP): These are false positives that correspond to the merging of objects in the GT mask into a single object in the test mask, one of whose objects has a match but is not validated by the given IoU threshold. One of the objects in the GT mask will be cyan, the others will be royal blue (often also associated with dark green).
+	-   ![grey](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/c6297f0d-1f10-44ce-ae81-1b73ce9de374) **grey**: these are objects eliminated with respect of distance to border parameter. 
+	-  ![black](https://github.com/MultimodalImagingCenter/MiC/assets/93767992/3a96b802-6ff8-4dad-9a60-339965a09b83) **black**: pixels belonging to no object.
 	
 ___Warning!___  
 Take a special care when using the option "Object (varying IoU)", the number of image can be quite high depending on the number of slices and the number of thresholds tested (defined using minimum, maximum and increment). As it is a composite image 4 images are created for each test (green for GT, red for TP in mask, blue for FN in mask and gray for non valid objects), the memory usage is high. 
